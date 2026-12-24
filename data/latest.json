@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-24T01:19:37+00:00",
+  "generated_utc": "2026-12-24T07:25:40+00:00",
   "manual": {
     "cleans": {
       "A": {
@@ -39,7 +39,7 @@
       "history": [],
       "last": null
     },
-    "generated_utc": "2026-12-24T01:19:38.926Z",
+    "generated_utc": "2026-12-24T07:25:42.953Z",
     "health": {
       "a_morbidities_total": 0,
       "a_mortalities_total": 0,
@@ -60,11 +60,11 @@
         "induction_date": null
       }
     },
-    "synced_local": "24 Dec 2026, 11:19 AEST",
-    "synced_utc": "2026-12-24T01:19:39+00:00"
+    "synced_local": "24 Dec 2026, 17:25 AEST",
+    "synced_utc": "2026-12-24T07:25:43+00:00"
   },
-  "reading_epoch": 1798075157,
-  "reading_local": "24 Dec 2026, 11:19 AEST",
+  "reading_epoch": 1798097119,
+  "reading_local": "24 Dec 2026, 17:25 AEST",
   "source": "Ecowitt WN1980C-WIFI7750 via Ecowitt API v3",
   "streams": {
     "cameras": "awaiting",
@@ -80,27 +80,27 @@
   "thi": {
     "label": "Normal",
     "level": "normal",
-    "value": 63.5
+    "value": 66.8
   },
   "units": "metric",
   "weather": {
-    "apparent_temp_c": 15.8,
-    "console_battery_v": 2.99,
-    "dew_point_c": 7.8,
-    "feels_like_c": 18.7,
-    "indoor_humidity_pct": 42.0,
-    "indoor_temp_c": 22.2,
-    "outdoor_humidity_pct": 49.0,
-    "outdoor_temp_c": 18.7,
-    "pressure_hpa": 1010.2,
+    "apparent_temp_c": 18.3,
+    "console_battery_v": 2.96,
+    "dew_point_c": 6.9,
+    "feels_like_c": 21.9,
+    "indoor_humidity_pct": 29.0,
+    "indoor_temp_c": 29.7,
+    "outdoor_humidity_pct": 38.0,
+    "outdoor_temp_c": 21.9,
+    "pressure_hpa": 1009.1,
     "rain_rate_mmhr": 0.0,
     "rain_today_mm": 0.0,
     "rain_week_mm": 27.2,
     "solar_wm2": null,
-    "vpd_kpa": 1.1,
-    "wind_direction_deg": 182,
+    "vpd_kpa": 1.63,
+    "wind_direction_deg": 189,
     "wind_direction_pt": "S",
-    "wind_gust_kmh": 23.8,
-    "wind_speed_kmh": 12.2
+    "wind_gust_kmh": 22.0,
+    "wind_speed_kmh": 14.8
   }
 }
