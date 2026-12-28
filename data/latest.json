@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28T07:36:43+00:00",
+  "generated_utc": "2026-12-28T18:01:10+00:00",
   "manual": {
     "cleans": {
       "A": {
@@ -39,7 +39,7 @@
       "history": [],
       "last": null
     },
-    "generated_utc": "2026-12-28T07:36:45.332Z",
+    "generated_utc": "2026-12-28T18:01:13.184Z",
     "health": {
       "a_morbidities_total": 0,
       "a_mortalities_total": 0,
@@ -60,11 +60,11 @@
         "induction_date": null
       }
     },
-    "synced_local": "28 Dec 2026, 17:36 AEST",
-    "synced_utc": "2026-12-28T07:36:45+00:00"
+    "synced_local": "29 Dec 2026, 04:01 AEST",
+    "synced_utc": "2026-12-28T18:01:13+00:00"
   },
-  "reading_epoch": 1798443345,
-  "reading_local": "28 Dec 2026, 17:35 AEST",
+  "reading_epoch": 1798480848,
+  "reading_local": "29 Dec 2026, 04:00 AEST",
   "source": "Ecowitt WN1980C-WIFI7750 via Ecowitt API v3",
   "streams": {
     "cameras": "awaiting",
@@ -78,29 +78,29 @@
     "weight": "awaiting"
   },
   "thi": {
-    "label": "Danger",
-    "level": "danger",
-    "value": 80.4
+    "label": "Normal",
+    "level": "normal",
+    "value": 70.0
   },
   "units": "metric",
   "weather": {
-    "apparent_temp_c": 35.9,
+    "apparent_temp_c": 24.4,
     "console_battery_v": 3.0,
-    "dew_point_c": 7.6,
-    "feels_like_c": 37.6,
-    "indoor_humidity_pct": 15.0,
-    "indoor_temp_c": 48.7,
-    "outdoor_humidity_pct": 16.0,
-    "outdoor_temp_c": 37.6,
-    "pressure_hpa": 1001.7,
+    "dew_point_c": 12.2,
+    "feels_like_c": 23.8,
+    "indoor_humidity_pct": 44.0,
+    "indoor_temp_c": 24.0,
+    "outdoor_humidity_pct": 48.0,
+    "outdoor_temp_c": 23.8,
+    "pressure_hpa": 999.3,
     "rain_rate_mmhr": 0.0,
     "rain_today_mm": 0.0,
     "rain_week_mm": 0.0,
     "solar_wm2": null,
-    "vpd_kpa": 5.45,
-    "wind_direction_deg": 298,
-    "wind_direction_pt": "WNW",
-    "wind_gust_kmh": 7.2,
-    "wind_speed_kmh": 5.5
+    "vpd_kpa": 1.53,
+    "wind_direction_deg": 17,
+    "wind_direction_pt": "NNE",
+    "wind_gust_kmh": 0.0,
+    "wind_speed_kmh": 0.0
   }
 }
